@@ -1,5 +1,7 @@
 # Binance Bitcoin MCP Tool
 
+[![smithery badge](https://smithery.ai/badge/@MilesCool/binance-mcp)](https://smithery.ai/server/@MilesCool/binance-mcp)
+
 This project provides a Model Context Protocol (MCP) tool for fetching Bitcoin price data from Binance. It allows large language models to access real-time and historical Bitcoin market data through a standardized interface.
 
 ## Features
@@ -12,6 +14,15 @@ This project provides a Model Context Protocol (MCP) tool for fetching Bitcoin p
 
 ## Installation
 
+### Installing via Smithery
+
+To install Binance Bitcoin Price Tool for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@MilesCool/binance-mcp):
+
+```bash
+npx -y @smithery/cli install @MilesCool/binance-mcp --client claude
+```
+
+### Manual Installation
 ```bash
 # Clone the repository
 git clone https://github.com/yourusername/binance-mcp.git
