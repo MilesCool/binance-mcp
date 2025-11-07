@@ -2,6 +2,10 @@
 
 This project provides a Model Context Protocol (MCP) tool for fetching Bitcoin price data from Binance. It allows large language models to access real-time and historical Bitcoin market data through a standardized interface.
 
+<a href="https://glama.ai/mcp/servers/@MilesCool/binance-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@MilesCool/binance-mcp/badge" alt="Binance Bitcoin Tool MCP server" />
+</a>
+
 ## Features
 
 - Get current Bitcoin ticker data (price, 24h change, volume, etc.)
@@ -81,4 +85,4 @@ To make changes to the project:
 
 ## Disclaimer
 
-This tool is provided for educational and informational purposes only. It is not financial advice. 
+This tool is provided for educational and informational purposes only. It is not financial advice.
